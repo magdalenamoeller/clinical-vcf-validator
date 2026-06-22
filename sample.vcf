@@ -1,0 +1,8 @@
+##fileformat=VCFv4.2
+##source=clinical-test
+
+#CHROM POS ID REF ALT QUAL FILTER INFO
+1 100 . A T 50 PASS DP=10
+1 101 . G C . PASS DP=12
+1 102 . T G 99 PASS DP=15
+1 103 . C A . PASS DP=8
